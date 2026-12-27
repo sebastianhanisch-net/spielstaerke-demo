@@ -199,8 +199,8 @@ with st.expander("📐 Mathematische Formulierung"):
 
 **Ausnutzbarkeit:** $\tfrac12 \Big( \big(\max_\beta u_1(\beta, \pi) - v^*\big) + \big(\max_\beta u_2(\pi, \beta) + v^*\big) \Big)$
 
-**Wertungszahl:** Die Zahlen $R_i$ werden so gewählt, dass die Erwartung $E_{ij} = 1 / (1 + 10^{(R_j - R_i)/400})$ zu den gerechneten Punktwerten
-passt (Summe je Spieler stimmt), mit $\sum_i R_i = 0$.
+**Wertungszahl:** Die Zahlen $R_i$ werden so gewählt, dass die Erwartung $E_{ij} = 1 / (1 + 10^{(R_j - R_i)/400})$ zu den gerechneten Ergebnissen
+passt (Summe je Spieler stimmt), mit $\sum_i R_i = 0$. Dafür zählt ein Sieg 1, ein Remis ½ und eine Niederlage 0.
         """
     )
 
