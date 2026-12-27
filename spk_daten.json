@@ -1,0 +1,828 @@
+{
+"laeufe": [
+{
+"gegner": "selbst",
+"seed": 0,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15476439,
+"ausnutzbar": 0.1494728370949074,
+"gegen_zufall": 0.6181326751619796
+},
+{
+"gegner": "selbst",
+"seed": 1,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15474783,
+"ausnutzbar": 0.13984736689814814,
+"gegen_zufall": 0.6182997611167772
+},
+{
+"gegner": "selbst",
+"seed": 2,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15475512,
+"ausnutzbar": 0.15409794560185183,
+"gegen_zufall": 0.6181202648715183
+},
+{
+"gegner": "selbst",
+"seed": 3,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15474839,
+"ausnutzbar": 0.16032353153935183,
+"gegen_zufall": 0.6181217634357992
+},
+{
+"gegner": "selbst",
+"seed": 4,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15474191,
+"ausnutzbar": 0.15108235677083331,
+"gegen_zufall": 0.6181258626412365
+},
+{
+"gegner": "selbst",
+"seed": 5,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15473448,
+"ausnutzbar": 0.16254943094135801,
+"gegen_zufall": 0.6180862777715375
+},
+{
+"gegner": "selbst",
+"seed": 6,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15474665,
+"ausnutzbar": 0.14735016999421297,
+"gegen_zufall": 0.6182064297671568
+},
+{
+"gegner": "selbst",
+"seed": 7,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15472821,
+"ausnutzbar": 0.16204231168016975,
+"gegen_zufall": 0.6180226107576253
+},
+{
+"gegner": "selbst",
+"seed": 8,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15475524,
+"ausnutzbar": 0.16363374686535492,
+"gegen_zufall": 0.6183300733152868
+},
+{
+"gegner": "selbst",
+"seed": 9,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 1000000,
+"aktualisierungen": 15474699,
+"ausnutzbar": 0.16275966314621912,
+"gegen_zufall": 0.618171412549712
+},
+{
+"gegner": "zufall",
+"seed": 0,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13502461,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8562552500490626
+},
+{
+"gegner": "zufall",
+"seed": 1,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13532332,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8923395572866432
+},
+{
+"gegner": "zufall",
+"seed": 2,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13315758,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8620101900802772
+},
+{
+"gegner": "zufall",
+"seed": 3,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13397134,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8973840077718098
+},
+{
+"gegner": "zufall",
+"seed": 4,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13361888,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8177024713105463
+},
+{
+"gegner": "zufall",
+"seed": 5,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13588891,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8802882535957997
+},
+{
+"gegner": "zufall",
+"seed": 6,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13490001,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8678644753287359
+},
+{
+"gegner": "zufall",
+"seed": 7,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13366238,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8816905708469971
+},
+{
+"gegner": "zufall",
+"seed": 8,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13355087,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8828269791047105
+},
+{
+"gegner": "zufall",
+"seed": 9,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 2000000,
+"aktualisierungen": 13421429,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.8876554092752591
+}
+],
+"kontrolle": [
+{
+"gegner": "selbst",
+"seed": 0,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 10000,
+"aktualisierungen": 144741,
+"ausnutzbar": 0.954883716724537,
+"gegen_zufall": 0.07983477855943044
+},
+{
+"gegner": "zufall",
+"seed": 0,
+"alpha": 0.5,
+"eps": 0.1,
+"partien": 10000,
+"aktualisierungen": 66038,
+"ausnutzbar": 1.0,
+"gegen_zufall": 0.5526092201774151
+}
+],
+"feld": [
+{
+"name": "alle_s0_a0.5_e0.3",
+"wertung": 45.565,
+"gegen_zufall": 0.7684767193918528,
+"ausnutzbar": 1.0
+},
+{
+"name": "alle_s0_a1.0_e0.3",
+"wertung": 16.871,
+"gegen_zufall": 0.5920326124791021,
+"ausnutzbar": 0.7040171682098765
+},
+{
+"name": "alle_s1_a0.5_e0.3",
+"wertung": 3.699,
+"gegen_zufall": 0.7359795973733729,
+"ausnutzbar": 1.0
+},
+{
+"name": "alle_s1_a1.0_e0.3",
+"wertung": 24.269,
+"gegen_zufall": 0.6239624469953435,
+"ausnutzbar": 0.5456460081500771
+},
+{
+"name": "alle_s2_a0.5_e0.3",
+"wertung": 21.766,
+"gegen_zufall": 0.6899140739818841,
+"ausnutzbar": 0.96875
+},
+{
+"name": "alle_s2_a1.0_e0.3",
+"wertung": 17.182,
+"gegen_zufall": 0.643086074285127,
+"ausnutzbar": 0.7221498842592593
+},
+{
+"name": "alle_s3_a0.5_e0.3",
+"wertung": 0.372,
+"gegen_zufall": 0.696952491467218,
+"ausnutzbar": 1.0
+},
+{
+"name": "alle_s3_a1.0_e0.3",
+"wertung": 7.852,
+"gegen_zufall": 0.6129341255113545,
+"ausnutzbar": 0.694091796875
+},
+{
+"name": "alle_s4_a0.5_e0.3",
+"wertung": 33.239,
+"gegen_zufall": 0.7225866182568851,
+"ausnutzbar": 1.0
+},
+{
+"name": "alle_s4_a1.0_e0.3",
+"wertung": 21.208,
+"gegen_zufall": 0.6302553771158664,
+"ausnutzbar": 0.4654352635513117
+},
+{
+"name": "alle_s5_a0.5_e0.3",
+"wertung": -21.938,
+"gegen_zufall": 0.7143913842686573,
+"ausnutzbar": 1.0
+},
+{
+"name": "alle_s5_a1.0_e0.3",
+"wertung": 12.427,
+"gegen_zufall": 0.6061687492861931,
+"ausnutzbar": 0.8547453703703703
+},
+{
+"name": "alle_s6_a0.5_e0.3",
+"wertung": 1.506,
+"gegen_zufall": 0.6704765474481964,
+"ausnutzbar": 1.0
+},
+{
+"name": "alle_s6_a1.0_e0.3",
+"wertung": 30.469,
+"gegen_zufall": 0.6585763937370872,
+"ausnutzbar": 0.55395809220679
+},
+{
+"name": "alle_s7_a0.5_e0.3",
+"wertung": 7.638,
+"gegen_zufall": 0.6672512019776186,
+"ausnutzbar": 0.9427083333333333
+},
+{
+"name": "alle_s7_a1.0_e0.3",
+"wertung": 19.529,
+"gegen_zufall": 0.6193661203134093,
+"ausnutzbar": 0.5916521990740741
+},
+{
+"name": "alle_s8_a0.5_e0.3",
+"wertung": -37.928,
+"gegen_zufall": 0.6828795035353086,
+"ausnutzbar": 1.0
+},
+{
+"name": "alle_s8_a1.0_e0.3",
+"wertung": 4.343,
+"gegen_zufall": 0.6227559182449218,
+"ausnutzbar": 0.563868393132716
+},
+{
+"name": "alle_s9_a0.5_e0.3",
+"wertung": 42.256,
+"gegen_zufall": 0.7541232756626459,
+"ausnutzbar": 1.0
+},
+{
+"name": "alle_s9_a1.0_e0.3",
+"wertung": 11.993,
+"gegen_zufall": 0.6148582320352103,
+"ausnutzbar": 0.6957269362461419
+},
+{
+"name": "eingefroren_s0_a0.5_e0.3",
+"wertung": -12.352,
+"gegen_zufall": 0.5804148979807919,
+"ausnutzbar": 0.8125
+},
+{
+"name": "eingefroren_s0_a1.0_e0.3",
+"wertung": 50.687,
+"gegen_zufall": 0.616251810421736,
+"ausnutzbar": 0.15934244791666669
+},
+{
+"name": "eingefroren_s1_a0.5_e0.3",
+"wertung": 51.613,
+"gegen_zufall": 0.6551472048555236,
+"ausnutzbar": 0.8741319444444444
+},
+{
+"name": "eingefroren_s1_a1.0_e0.3",
+"wertung": 50.602,
+"gegen_zufall": 0.6165640435032939,
+"ausnutzbar": 0.162909236955054
+},
+{
+"name": "eingefroren_s2_a0.5_e0.3",
+"wertung": 49.876,
+"gegen_zufall": 0.7180407302369796,
+"ausnutzbar": 0.859375
+},
+{
+"name": "eingefroren_s2_a1.0_e0.3",
+"wertung": 48.718,
+"gegen_zufall": 0.6144363698540025,
+"ausnutzbar": 0.18094763736175412
+},
+{
+"name": "eingefroren_s3_a0.5_e0.3",
+"wertung": 9.187,
+"gegen_zufall": 0.618061358270843,
+"ausnutzbar": 0.7139756944444444
+},
+{
+"name": "eingefroren_s3_a1.0_e0.3",
+"wertung": 49.393,
+"gegen_zufall": 0.62531840952518,
+"ausnutzbar": 0.20569617921596361
+},
+{
+"name": "eingefroren_s4_a0.5_e0.3",
+"wertung": 43.766,
+"gegen_zufall": 0.6742309823890396,
+"ausnutzbar": 0.7083333333333333
+},
+{
+"name": "eingefroren_s4_a1.0_e0.3",
+"wertung": 45.881,
+"gegen_zufall": 0.6181480393859872,
+"ausnutzbar": 0.19036036361882713
+},
+{
+"name": "eingefroren_s5_a0.5_e0.3",
+"wertung": 42.268,
+"gegen_zufall": 0.66939632631227,
+"ausnutzbar": 0.7777777777777778
+},
+{
+"name": "eingefroren_s5_a1.0_e0.3",
+"wertung": 50.74,
+"gegen_zufall": 0.616180360213261,
+"ausnutzbar": 0.15359534746334874
+},
+{
+"name": "eingefroren_s6_a0.5_e0.3",
+"wertung": 47.409,
+"gegen_zufall": 0.6522612581732177,
+"ausnutzbar": 0.875
+},
+{
+"name": "eingefroren_s6_a1.0_e0.3",
+"wertung": 51.025,
+"gegen_zufall": 0.6165200140927561,
+"ausnutzbar": 0.17915476104359568
+},
+{
+"name": "eingefroren_s7_a0.5_e0.3",
+"wertung": 54.861,
+"gegen_zufall": 0.6866653218236279,
+"ausnutzbar": 0.8333333333333333
+},
+{
+"name": "eingefroren_s7_a1.0_e0.3",
+"wertung": 48.679,
+"gegen_zufall": 0.6193844035665789,
+"ausnutzbar": 0.2060283142843364
+},
+{
+"name": "eingefroren_s8_a0.5_e0.3",
+"wertung": 7.586,
+"gegen_zufall": 0.583961611552972,
+"ausnutzbar": 0.7777777777777778
+},
+{
+"name": "eingefroren_s8_a1.0_e0.3",
+"wertung": 50.002,
+"gegen_zufall": 0.6165587312528921,
+"ausnutzbar": 0.18743482048128857
+},
+{
+"name": "eingefroren_s9_a0.5_e0.3",
+"wertung": 26.288,
+"gegen_zufall": 0.7122780965363016,
+"ausnutzbar": 1.0
+},
+{
+"name": "eingefroren_s9_a1.0_e0.3",
+"wertung": 50.331,
+"gegen_zufall": 0.6160519757100363,
+"ausnutzbar": 0.14887981650270063
+},
+{
+"name": "selbst_s0_a0.5_e0.1",
+"wertung": 50.715,
+"gegen_zufall": 0.6181326751619796,
+"ausnutzbar": 0.1494728370949074
+},
+{
+"name": "selbst_s0_a0.5_e0.3",
+"wertung": 50.306,
+"gegen_zufall": 0.6177970269076439,
+"ausnutzbar": 0.17985139069733797
+},
+{
+"name": "selbst_s0_a1.0_e0.3",
+"wertung": 50.282,
+"gegen_zufall": 0.6178500453776816,
+"ausnutzbar": 0.16870192539544754
+},
+{
+"name": "selbst_s1_a0.5_e0.1",
+"wertung": 50.702,
+"gegen_zufall": 0.6182997611167772,
+"ausnutzbar": 0.13984736689814814
+},
+{
+"name": "selbst_s1_a0.5_e0.3",
+"wertung": 50.305,
+"gegen_zufall": 0.6179180017410553,
+"ausnutzbar": 0.16565770278742284
+},
+{
+"name": "selbst_s1_a1.0_e0.3",
+"wertung": 50.432,
+"gegen_zufall": 0.6181376415273248,
+"ausnutzbar": 0.1602514447498714
+},
+{
+"name": "selbst_s2_a0.5_e0.1",
+"wertung": 50.61,
+"gegen_zufall": 0.6181202648715183,
+"ausnutzbar": 0.15409794560185183
+},
+{
+"name": "selbst_s2_a0.5_e0.3",
+"wertung": 50.232,
+"gegen_zufall": 0.617753652689359,
+"ausnutzbar": 0.17639084804205246
+},
+{
+"name": "selbst_s2_a1.0_e0.3",
+"wertung": 50.464,
+"gegen_zufall": 0.6181574099388341,
+"ausnutzbar": 0.14924301335841048
+},
+{
+"name": "selbst_s3_a0.5_e0.1",
+"wertung": 50.745,
+"gegen_zufall": 0.6181217634357992,
+"ausnutzbar": 0.16032353153935183
+},
+{
+"name": "selbst_s3_a0.5_e0.3",
+"wertung": 50.452,
+"gegen_zufall": 0.6180074167131226,
+"ausnutzbar": 0.16569387176890432
+},
+{
+"name": "selbst_s3_a1.0_e0.3",
+"wertung": 50.336,
+"gegen_zufall": 0.6180534868760623,
+"ausnutzbar": 0.1651219497492284
+},
+{
+"name": "selbst_s4_a0.5_e0.1",
+"wertung": 50.676,
+"gegen_zufall": 0.6181258626412365,
+"ausnutzbar": 0.15108235677083331
+},
+{
+"name": "selbst_s4_a0.5_e0.3",
+"wertung": 50.456,
+"gegen_zufall": 0.6180693545188707,
+"ausnutzbar": 0.1747327262972608
+},
+{
+"name": "selbst_s4_a1.0_e0.3",
+"wertung": 50.473,
+"gegen_zufall": 0.6180826355369674,
+"ausnutzbar": 0.1618803047839506
+},
+{
+"name": "selbst_s5_a0.5_e0.1",
+"wertung": 50.68,
+"gegen_zufall": 0.6180862777715375,
+"ausnutzbar": 0.16254943094135801
+},
+{
+"name": "selbst_s5_a0.5_e0.3",
+"wertung": 50.25,
+"gegen_zufall": 0.6180057293755963,
+"ausnutzbar": 0.17073869116512344
+},
+{
+"name": "selbst_s5_a1.0_e0.3",
+"wertung": 50.367,
+"gegen_zufall": 0.6178493071827891,
+"ausnutzbar": 0.17154370217656892
+},
+{
+"name": "selbst_s6_a0.5_e0.1",
+"wertung": 50.928,
+"gegen_zufall": 0.6182064297671568,
+"ausnutzbar": 0.14735016999421297
+},
+{
+"name": "selbst_s6_a0.5_e0.3",
+"wertung": 50.439,
+"gegen_zufall": 0.6179615348296694,
+"ausnutzbar": 0.17363447024498457
+},
+{
+"name": "selbst_s6_a1.0_e0.3",
+"wertung": 50.55,
+"gegen_zufall": 0.6180325518994445,
+"ausnutzbar": 0.16417100694444445
+},
+{
+"name": "selbst_s7_a0.5_e0.1",
+"wertung": 50.641,
+"gegen_zufall": 0.6180226107576253,
+"ausnutzbar": 0.16204231168016975
+},
+{
+"name": "selbst_s7_a0.5_e0.3",
+"wertung": 50.359,
+"gegen_zufall": 0.6180219063458838,
+"ausnutzbar": 0.16891969280478394
+},
+{
+"name": "selbst_s7_a1.0_e0.3",
+"wertung": 50.064,
+"gegen_zufall": 0.617859687045755,
+"ausnutzbar": 0.18553067431037806
+},
+{
+"name": "selbst_s8_a0.5_e0.1",
+"wertung": 50.72,
+"gegen_zufall": 0.6183300733152868,
+"ausnutzbar": 0.16363374686535492
+},
+{
+"name": "selbst_s8_a0.5_e0.3",
+"wertung": 50.53,
+"gegen_zufall": 0.6180460411158708,
+"ausnutzbar": 0.1557685004340278
+},
+{
+"name": "selbst_s8_a1.0_e0.3",
+"wertung": 50.536,
+"gegen_zufall": 0.6182874180940222,
+"ausnutzbar": 0.15003119574652776
+},
+{
+"name": "selbst_s9_a0.5_e0.1",
+"wertung": 50.668,
+"gegen_zufall": 0.618171412549712,
+"ausnutzbar": 0.16275966314621912
+},
+{
+"name": "selbst_s9_a0.5_e0.3",
+"wertung": 50.325,
+"gegen_zufall": 0.6180070988212107,
+"ausnutzbar": 0.17226155598958331
+},
+{
+"name": "selbst_s9_a1.0_e0.3",
+"wertung": 50.468,
+"gegen_zufall": 0.6179699127544727,
+"ausnutzbar": 0.1730565200617284
+},
+{
+"name": "zufall_s0_a0.5_e0.1",
+"wertung": -40.752,
+"gegen_zufall": 0.8562552500490626,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s0_a0.5_e0.3",
+"wertung": -62.726,
+"gegen_zufall": 0.884588877360026,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s0_a1.0_e0.3",
+"wertung": -154.614,
+"gegen_zufall": 0.5529484201013395,
+"ausnutzbar": 0.9898324974279835
+},
+{
+"name": "zufall_s1_a0.5_e0.1",
+"wertung": -10.842,
+"gegen_zufall": 0.8923395572866432,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s1_a0.5_e0.3",
+"wertung": -78.463,
+"gegen_zufall": 0.8896938528053064,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s1_a1.0_e0.3",
+"wertung": -161.396,
+"gegen_zufall": 0.5529117484120709,
+"ausnutzbar": 0.9986979166666666
+},
+{
+"name": "zufall_s2_a0.5_e0.1",
+"wertung": -44.878,
+"gegen_zufall": 0.8620101900802772,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s2_a0.5_e0.3",
+"wertung": -93.98,
+"gegen_zufall": 0.8878839751820505,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s2_a1.0_e0.3",
+"wertung": -157.215,
+"gegen_zufall": 0.5562184978973361,
+"ausnutzbar": 0.9743923611111112
+},
+{
+"name": "zufall_s3_a0.5_e0.1",
+"wertung": 16.45,
+"gegen_zufall": 0.8973840077718098,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s3_a0.5_e0.3",
+"wertung": -48.646,
+"gegen_zufall": 0.8872029575300805,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s3_a1.0_e0.3",
+"wertung": -160.204,
+"gegen_zufall": 0.5604363672181227,
+"ausnutzbar": 0.9914641203703702
+},
+{
+"name": "zufall_s4_a0.5_e0.1",
+"wertung": -110.123,
+"gegen_zufall": 0.8177024713105463,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s4_a0.5_e0.3",
+"wertung": -55.337,
+"gegen_zufall": 0.8594707441918644,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s4_a1.0_e0.3",
+"wertung": -157.646,
+"gegen_zufall": 0.5641475028991756,
+"ausnutzbar": 0.9862738715277777
+},
+{
+"name": "zufall_s5_a0.5_e0.1",
+"wertung": -67.837,
+"gegen_zufall": 0.8802882535957997,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s5_a0.5_e0.3",
+"wertung": -134.859,
+"gegen_zufall": 0.8983246603129822,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s5_a1.0_e0.3",
+"wertung": -157.522,
+"gegen_zufall": 0.5552338297664033,
+"ausnutzbar": 0.9822852366255144
+},
+{
+"name": "zufall_s6_a0.5_e0.1",
+"wertung": 27.031,
+"gegen_zufall": 0.8678644753287359,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s6_a0.5_e0.3",
+"wertung": -39.487,
+"gegen_zufall": 0.889621624730742,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s6_a1.0_e0.3",
+"wertung": -147.36,
+"gegen_zufall": 0.5622824844475269,
+"ausnutzbar": 0.9585503472222221
+},
+{
+"name": "zufall_s7_a0.5_e0.1",
+"wertung": -51.565,
+"gegen_zufall": 0.8816905708469971,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s7_a0.5_e0.3",
+"wertung": -69.046,
+"gegen_zufall": 0.8808439513783395,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s7_a1.0_e0.3",
+"wertung": -157.307,
+"gegen_zufall": 0.5614775578698019,
+"ausnutzbar": 0.9898726851851851
+},
+{
+"name": "zufall_s8_a0.5_e0.1",
+"wertung": -30.722,
+"gegen_zufall": 0.8828269791047105,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s8_a0.5_e0.3",
+"wertung": -60.582,
+"gegen_zufall": 0.8932475768980175,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s8_a1.0_e0.3",
+"wertung": -156.862,
+"gegen_zufall": 0.5636927407936383,
+"ausnutzbar": 0.9622636959876543
+},
+{
+"name": "zufall_s9_a0.5_e0.1",
+"wertung": -45.598,
+"gegen_zufall": 0.8876554092752591,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s9_a0.5_e0.3",
+"wertung": -27.49,
+"gegen_zufall": 0.8842591964658886,
+"ausnutzbar": 1.0
+},
+{
+"name": "zufall_s9_a1.0_e0.3",
+"wertung": -154.008,
+"gegen_zufall": 0.5590775629989222,
+"ausnutzbar": 0.9694552951388888
+}
+]
+}
